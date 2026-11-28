@@ -37,8 +37,8 @@ This project simulates a functional Security Operations Center (SOC) environment
 
 ## Attacks
 
-- **SSH Brute Force**: Simulated attack on an Ubuntu SSH server  
-- **RDP Brute Force**: Simulated unauthorized access attempts to Windows RDP  
+- **SSH Brute Force**: Real attacks on an Ubuntu SSH server  
+- **RDP Brute Force**: Real unauthorized access attempts to Windows RDP  
 - **Mythic Payload Execution**:
   - File download from victim  
   - Command execution from C2  
