@@ -7,7 +7,7 @@ This project simulates a functional Security Operations Center (SOC) environment
 ---
 
 ## Network Topology
-<img width="2106" height="1120" alt="Screenshot (2352)" src="https://github.com/user-attachments/assets/87d4ef70-bf58-4932-a656-1c7608a680c1" />
+<img width="2261" height="1260" alt="Screenshot (2361)" src="https://github.com/user-attachments/assets/0dc91c82-a297-497f-b8a3-7fb4cf41fc67" />
 
 
 
